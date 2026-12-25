@@ -30,11 +30,11 @@ Fort St John is the most critical store within the Processed Food department, st
 
 **3. Employee Outliers**
 
-Employee 7431 (aged 62) is a significant outlier — much older than the department average of 39 years. This reinforces the pattern that older employees with longer tenure tend to accumulate more absent hours, likely due to health-related factors.
+Employee 7431 (aged 62) is a significant outlier — much older than the department average of 39 years. This reinforces the pattern that older employees with longer tenure tend to accumulate more absent hours, which may be related to health factors.
 
 **4. Age & Tenure**
 
-Older employees with longer service tend to have higher absenteeism, suggesting that physical wear and chronic health conditions accumulate over time. This pattern is consistent across departments.
+Older employees with longer service tend to have higher absenteeism, which could reflect physical wear or health conditions, although the dataset does not include causes of absence. This pattern is consistent across departments.
 
 **5. Gender**
 
